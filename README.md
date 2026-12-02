@@ -60,4 +60,4 @@ MIT — آزاد برای استفاده، تغییر و اشتراکگذاری.
 
 ---
 
-### این پروژه با استفاده از [OpenCode](https://opencode.ai) و مدل **Big Pickle** ساخته شده است.❤️
+### به کمک [OpenCode](https://opencode.ai) و با مدل **Big Pickle** .❤️
